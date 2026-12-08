@@ -10,7 +10,7 @@ AI writing has patterns. Predictable phrases, structures, rhythms. This skill te
 
 ## Skill Structure
 
-```
+```txt
 stop-slop/
 ├── SKILL.md              # Core instructions
 ├── references/
@@ -44,7 +44,7 @@ stop-slop/
 Rate 1-10 on each dimension:
 
 | Dimension | Question |
-|-----------|----------|
+| ----------- | ---------- |
 | Directness | Statements or announcements? |
 | Rhythm | Varied or metronomic? |
 | Trust | Respects reader intelligence? |
